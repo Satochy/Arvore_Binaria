@@ -1,0 +1,13 @@
+# Executáveis e binários de compilação
+*.exe
+*.out
+*.o
+*.obj
+
+# Pasta de saída dos binários
+output/
+
+# Ficheiros gerados do Graphviz
+*.dot
+*.png
+*.svg
