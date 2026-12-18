@@ -3,11 +3,16 @@
 *.out
 *.o
 *.obj
+*.pdb
+*.ilk
 
 # Pasta de saída dos binários
 output/
 
-# Ficheiros gerados do Graphviz
+# Arquivos gerados do Graphviz
 *.dot
 *.png
 *.svg
+
+# Configurações locais do editor
+.vscode/
