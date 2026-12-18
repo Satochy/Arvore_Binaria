@@ -49,8 +49,8 @@ g++ Arvore_BInaria.cpp -o arvore
 ```
 
 ### 4. Renderizar o Grafo (Graphviz)
-Após a execução, o programa gera um arquivo `.dot` com a estrutura da árvore. Para transformá-lo em imagem:
+Após a execução, o programa gera o arquivo `arvore_avl.dot` com a estrutura da árvore. Para transformá-lo em imagem:
 
 ```bash
-dot -Tpng arvore.dot -o arvore.png
+dot -Tpng arvore_avl.dot -o arvore.png
 ```
